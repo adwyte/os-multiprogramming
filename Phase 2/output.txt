@@ -1,0 +1,41 @@
+HELLO WORLD!____________________________
+
+Program Terminated Successfully :- 
+
+Job ID: 1	SI: 3	TI: 0	PI: 0	TTC : 4	LLC: 1	IR: H___
+
+
+---PROGRAM TERMINATED ABNORMALLY---
+Error ( PI = 1 ): Opcode Error
+
+Job ID: 3	SI: 0	TI: 0	PI: 0	TTC : 1	LLC: 0	IR: GM10
+
+
+---PROGRAM TERMINATED ABNORMALLY---
+Error ( PI = 1 ): Opcode Error
+
+Job ID: 4	SI: 1	TI: 0	PI: 0	TTC : 3	LLC: 0	IR: 1PD1
+
+
+---PROGRAM TERMINATED ABNORMALLY---
+Error: Out of Data 
+
+---PROGRAM TERMINATED ABNORMALLY---
+Error ( PI = 3 ): Invalid Page Fault
+
+Job ID: 6	SI: 2	TI: 0	PI: 3	TTC : 3	LLC: 1	IR: PD10
+
+
+---PROGRAM TERMINATED ABNORMALLY---
+Error ( TI = 2 )= Time Limit Exceed
+
+Job ID: 5	SI: 0	TI: 2	PI: 0	TTC : 2	LLC: 0	IR: GD10
+
+
+---PROGRAM TERMINATED ABNORMALLY---
+Error: Line Limit Exceed
+
+Program Terminated Successfully :- 
+
+Job ID: 2	SI: 3	TI: 0	PI: 0	TTC : 4	LLC: 1	IR: H___
+
